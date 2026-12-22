@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="C2" id="containers">
+    <mxGraphModel pageWidth="1200" pageHeight="650">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="scope" value="Система записи" vertex="1" parent="1" style="whiteSpace=wrap;fontSize=17;fillColor=#e6f5f2;strokeColor=#216359;verticalAlign=top;spacingTop=14;dashed=1;fillColor=#fafafa;">
+          <mxGeometry as="geometry" x="35" y="110" width="700" height="245" />
+        </mxCell>
+        <mxCell id="ui" value="Веб-приложение&#10;Выбор времени" vertex="1" parent="scope" style="whiteSpace=wrap;fontSize=17;fillColor=#e6f5f2;strokeColor=#216359;">
+          <mxGeometry as="geometry" x="25" y="90" width="200" height="95" />
+        </mxCell>
+        <mxCell id="server" value="Сервис записи&#10;Передаёт запрос" vertex="1" parent="scope" style="whiteSpace=wrap;fontSize=17;fillColor=#e6f5f2;strokeColor=#216359;">
+          <mxGeometry as="geometry" x="465" y="90" width="205" height="95" />
+        </mxCell>
+        <mxCell id="ext" value="Расписание&#10;Создаёт запись" vertex="1" parent="1" style="whiteSpace=wrap;fontSize=17;fillColor=#e6f5f2;strokeColor=#216359;fillColor=#eeeeee;strokeColor=#475569;">
+          <mxGeometry as="geometry" x="960" y="200" width="205" height="95" />
+        </mxCell>
+        <mxCell id="e0" edge="1" source="ui" target="server" parent="1" value="Выбрать слот&#10;HTTPS, JSON" style="endArrow=block;strokeWidth=2;fontSize=15;labelBackgroundColor=#ffffff;strokeColor=#00735b;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" edge="1" source="server" target="ext" parent="1" value="Создать запись&#10;HTTPS, JSON" style="endArrow=block;strokeWidth=2;fontSize=15;labelBackgroundColor=#ffffff;strokeColor=#475569;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="key" value="Зелёный — новый поток. Серый — существующий. Стрелка указывает инициатора и получателя запроса." vertex="1" parent="1" style="whiteSpace=wrap;fontSize=17;fillColor=#e6f5f2;strokeColor=#216359;fillColor=none;strokeColor=none;">
+          <mxGeometry as="geometry" x="35" y="392" width="1130" height="52" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

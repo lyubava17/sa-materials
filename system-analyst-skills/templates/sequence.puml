@@ -1,0 +1,15 @@
+@startuml
+title Проверка результата операции
+actor "Пользователь" as User
+participant "Интерфейс" as UI
+participant "Сервис" as API
+User -> UI : Начать операцию
+UI -> API : Запрос
+alt Сервис подтвердил успех
+    API --> UI : Подтверждение
+    UI --> User : Показать результат
+else Сервис отклонил запрос
+    API --> UI : Причина отказа
+    UI --> User : Показать причину
+end
+@enduml
